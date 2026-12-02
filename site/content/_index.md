@@ -18,26 +18,38 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">8.8</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-01/">V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation</a>
-<div class="pick-tldr">提出源感知的视频到空间音频基准 V2SA-Bench，含1274段人工标注视频与12个无参考指标，评测13个基线。</div>
-<div class="pick-meta"><span class="tag-pill">#双耳音频</span><span>· 2026-12-01</span></div>
+<div class="pick-score">8.2</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-02/">Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments</a>
+<div class="pick-tldr">用1B参数DiT+flow matching统一歌声、语音与乐器零样本合成，共享VAE隐空间与F0接口，蒸馏至两步采样。</div>
+<div class="pick-meta"><span class="tag-pill">#音频生成</span><span>· 2026-12-02</span></div>
 </div>
 </div>
 
 <div class="dashboard">
-<div class="stat-card"><div class="stat-num">7</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">2</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-01</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">8.2</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-02</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-01/" class="btn-primary">查看 2026-12-01 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-02/" class="btn-primary">查看 2026-12-02 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-02/noise-disentanglement-via-cross-reconstruction-for-noise-rob-2612-01910/">Noise Disentanglement via Cross-Reconstruction for Noise-Robust Speaker Verification</a>
+<div class="card-meta">
+<span class="card-score">8.2</span>
+<span class="tag-pill">#语音增强</span>
+<span class="card-date">2026-12-02</span>
+</div>
+<div class="card-tldr">提出交叉重建框架CRND，用两个轻量编码器分别编码含噪语音与注入噪声，通过跨视图重建与多视图对比损失实现噪声解耦，提升噪声鲁棒说话人确认。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -84,18 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-11-25</span>
 </div>
 <div class="card-tldr">用麦克风阵列测得的声源方向作为视觉提示与可验证奖励，在线判定多人对话中谁在对谁说话。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-11-25/mask-based-speech-enhancement-for-spatial-audio-effects-of-s-2611-32910/">Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal Representation and Channel-Specific Masking</a>
-<div class="card-meta">
-<span class="card-score">8.2</span>
-<span class="tag-pill">#语音增强</span>
-<span class="card-date">2026-11-25</span>
-</div>
-<div class="card-tldr">系统比较麦克风、波束成形与一阶Ambisonics域中时频掩蔽的语音增强与空间线索保持效果。</div>
 </div>
 </div>
 
