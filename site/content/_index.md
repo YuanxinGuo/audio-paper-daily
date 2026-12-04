@@ -19,20 +19,20 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
 <div class="pick-score">8.2</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-02/">Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments</a>
-<div class="pick-tldr">用1B参数DiT+flow matching统一歌声、语音与乐器零样本合成，共享VAE隐空间与F0接口，蒸馏至两步采样。</div>
-<div class="pick-meta"><span class="tag-pill">#音频生成</span><span>· 2026-12-02</span></div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-04/">BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation</a>
+<div class="pick-tldr">提出 BL3SS 双耳多声源三维定位框架，用单耳编码器加耳间融合编码器缓解前后与俯仰歧义，并在混响下保持鲁棒。</div>
+<div class="pick-meta"><span class="tag-pill">#声源定位</span><span>· 2026-12-04</span></div>
 </div>
 </div>
 
 <div class="dashboard">
-<div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
+<div class="stat-card"><div class="stat-num">3</div><div class="stat-label">今日抽取</div></div>
 <div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
 <div class="stat-card stat-top"><div class="stat-num">8.2</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-02</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-04</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-02/" class="btn-primary">查看 2026-12-02 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-04/" class="btn-primary">查看 2026-12-04 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
