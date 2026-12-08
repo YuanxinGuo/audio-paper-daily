@@ -19,25 +19,49 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
 <div class="pick-score">8.2</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-04/">BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation</a>
-<div class="pick-tldr">提出 BL3SS 双耳多声源三维定位框架，用单耳编码器加耳间融合编码器缓解前后与俯仰歧义，并在混响下保持鲁棒。</div>
-<div class="pick-meta"><span class="tag-pill">#声源定位</span><span>· 2026-12-04</span></div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-08/">SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs</a>
+<div class="pick-tldr">将空间测量外化为工具调用，Audio LLM 仅凭单声道与问题自适应选择时间窗，实现 FOA 空间音频理解。</div>
+<div class="pick-meta"><span class="tag-pill">#双耳音频</span><span>· 2026-12-08</span></div>
 </div>
 </div>
 
 <div class="dashboard">
-<div class="stat-card"><div class="stat-num">3</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">2</div><div class="stat-label">重点领域</div></div>
 <div class="stat-card stat-top"><div class="stat-num">8.2</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-04</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-08</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-04/" class="btn-primary">查看 2026-12-04 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-08/" class="btn-primary">查看 2026-12-08 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-08/sonatine-spatial-audio-understanding-via-tool-integrated-rea-2612-10637/">SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs</a>
+<div class="card-meta">
+<span class="card-score">8.2</span>
+<span class="tag-pill">#双耳音频</span>
+<span class="card-date">2026-12-08</span>
+</div>
+<div class="card-tldr">将空间测量外化为工具调用，Audio LLM 仅凭单声道与问题自适应选择时间窗，实现 FOA 空间音频理解。</div>
+</div>
+</div>
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-08/omni-h3-av-scaling-universal-audio-video-restoration-to-infi-2612-10365/">Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons</a>
+<div class="card-meta">
+<span class="card-score">7.0</span>
+<span class="tag-pill">#语音增强</span>
+<span class="card-date">2026-12-08</span>
+</div>
+<div class="card-tldr">提出 Omni-H3-AV，用解耦视觉/声学轨迹与门控路由，统一处理现代视频与百年档案影片的音视频修复。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -72,30 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-12-01</span>
 </div>
 <div class="card-tldr">提出以参数量和延迟为分母的语音增强效率比值指标，并据此设计轻量低延迟模型 VELLSE，在 VoiceBank-DEMAND 上取得轻/重量级 SOTA。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-11-26/fsc-net-integrating-fast-fourier-convolutions-and-progressiv-2606-06962/">FSC-Net: Integrating Fast Fourier Convolutions and Progressive Learning for Speech Bandwidth Extension</a>
-<div class="card-meta">
-<span class="card-score">8.2</span>
-<span class="tag-pill">#语音增强</span>
-<span class="card-date">2026-11-26</span>
-</div>
-<div class="card-tldr">FSC-Net 用快速傅里叶卷积扩展感受野至全频谱，并以频率渐进课程学习重建高频，实现 1.54M 参数的高效语音带宽扩展。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-11-25/bearing-who-is-talking-to-whom-grounding-acoustic-direction--2611-31735/">BEARING: Who Is Talking to Whom? Grounding Acoustic Direction in Vision for Online Multi-Party Conversation</a>
-<div class="card-meta">
-<span class="card-score">8.8</span>
-<span class="tag-pill">#目标说话人提取</span>
-<span class="card-date">2026-11-25</span>
-</div>
-<div class="card-tldr">用麦克风阵列测得的声源方向作为视觉提示与可验证奖励，在线判定多人对话中谁在对谁说话。</div>
 </div>
 </div>
 
