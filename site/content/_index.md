@@ -18,26 +18,62 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">8.2</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-08/">SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs</a>
-<div class="pick-tldr">将空间测量外化为工具调用，Audio LLM 仅凭单声道与问题自适应选择时间窗，实现 FOA 空间音频理解。</div>
-<div class="pick-meta"><span class="tag-pill">#双耳音频</span><span>· 2026-12-08</span></div>
+<div class="pick-score">8.8</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-09/">Conversation FM: Tuning into Any Conversation in Acoustic Spaces</a>
+<div class="pick-tldr">用紧凑麦克风阵列分离车内多路并发对话，结合词级时间戳与小语言模型将说话人聚类成对话流。</div>
+<div class="pick-meta"><span class="tag-pill">#语音分离</span><span>· 2026-12-09</span></div>
 </div>
 </div>
 
 <div class="dashboard">
 <div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">2</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">8.2</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-08</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">3</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-09</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-08/" class="btn-primary">查看 2026-12-08 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-09/" class="btn-primary">查看 2026-12-09 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-09/estimation-of-dense-pinna-landmarks-from-3d-head-meshes-2612-12910/">Estimation of Dense Pinna Landmarks from 3D Head Meshes</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#双耳音频</span>
+<span class="card-date">2026-12-09</span>
+</div>
+<div class="card-tldr">在3D头部网格上估计205点密集耳廓关键点，融合形状模型、DiffusionNet与多视角热图网络，达1.65mm误差。</div>
+</div>
+</div>
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-09/beyond-hard-transcripts-a-continuous-interface-to-pre-traine-2612-12745/">Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#语音增强</span>
+<span class="card-date">2026-12-09</span>
+</div>
+<div class="card-tldr">用CTC对齐把构音障碍语音压成连续前缀，引导预训练TTS重建清晰语音，并用GRPO按ASR可懂度优化。</div>
+</div>
+</div>
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-09/conversation-fm-tuning-into-any-conversation-in-acoustic-spa-2612-12241/">Conversation FM: Tuning into Any Conversation in Acoustic Spaces</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#语音分离</span>
+<span class="card-date">2026-12-09</span>
+</div>
+<div class="card-tldr">用紧凑麦克风阵列分离车内多路并发对话，结合词级时间戳与小语言模型将说话人聚类成对话流。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -60,42 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-12-08</span>
 </div>
 <div class="card-tldr">提出 Omni-H3-AV，用解耦视觉/声学轨迹与门控路由，统一处理现代视频与百年档案影片的音视频修复。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-02/noise-disentanglement-via-cross-reconstruction-for-noise-rob-2612-01910/">Noise Disentanglement via Cross-Reconstruction for Noise-Robust Speaker Verification</a>
-<div class="card-meta">
-<span class="card-score">8.2</span>
-<span class="tag-pill">#语音增强</span>
-<span class="card-date">2026-12-02</span>
-</div>
-<div class="card-tldr">提出交叉重建框架CRND，用两个轻量编码器分别编码含噪语音与注入噪声，通过跨视图重建与多视图对比损失实现噪声解耦，提升噪声鲁棒说话人确认。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-01/v2sa-bench-a-source-aware-benchmark-for-video-to-spatial-aud-2611-40630/">V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation</a>
-<div class="card-meta">
-<span class="card-score">8.8</span>
-<span class="tag-pill">#双耳音频</span>
-<span class="card-date">2026-12-01</span>
-</div>
-<div class="card-tldr">提出源感知的视频到空间音频基准 V2SA-Bench，含1274段人工标注视频与12个无参考指标，评测13个基线。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-01/miles-per-gallon-efficiency-metrics-preliminary-benchmarking-2611-40966/">Miles Per Gallon: Efficiency Metrics & Preliminary Benchmarking Results for Very Efficient Low Latency Speech Enhancement</a>
-<div class="card-meta">
-<span class="card-score">7.8</span>
-<span class="tag-pill">#语音增强</span>
-<span class="card-date">2026-12-01</span>
-</div>
-<div class="card-tldr">提出以参数量和延迟为分母的语音增强效率比值指标，并据此设计轻量低延迟模型 VELLSE，在 VoiceBank-DEMAND 上取得轻/重量级 SOTA。</div>
 </div>
 </div>
 
