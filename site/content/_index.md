@@ -18,26 +18,74 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">8.2</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-10/">Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes</a>
-<div class="pick-tldr">提出双耳空间音频问答基准TC-SpARQ与事件条件空间编码器SMOSS-Audio，实现目标条件下的空间属性推理。</div>
-<div class="pick-meta"><span class="tag-pill">#双耳音频</span><span>· 2026-12-10</span></div>
+<div class="pick-score">8.8</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-11/">MOSmaxxing: On the Pitfalls of Optimizing Predicted Speech Quality Scores</a>
+<div class="pick-tldr">系统检验优化预测MOS是否真能提升听感，发现对抗扰动与微调均可抬高MOS却无一致主观收益。</div>
+<div class="pick-meta"><span class="tag-pill">#语音增强</span><span>· 2026-12-11</span></div>
 </div>
 </div>
 
 <div class="dashboard">
 <div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">5</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">8.2</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-10</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">6</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-11</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-10/" class="btn-primary">查看 2026-12-10 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-11/" class="btn-primary">查看 2026-12-11 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-11/adapting-speech-foundation-models-for-target-speaker-asr-via-2612-17066/">Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#目标说话人提取</span>
+<span class="card-date">2026-12-11</span>
+</div>
+<div class="card-tldr">提出 FAME 框架，用前缀式注册-混合注意力（PEMA）将语音基础模型适配为目标说话人条件化表示，配合冻结 LLM 解码器完成 TS-ASR。</div>
+</div>
+</div>
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-11/mosmaxxing-on-the-pitfalls-of-optimizing-predicted-speech-qu-2612-16096/">MOSmaxxing: On the Pitfalls of Optimizing Predicted Speech Quality Scores</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#语音增强</span>
+<span class="card-date">2026-12-11</span>
+</div>
+<div class="card-tldr">系统检验优化预测MOS是否真能提升听感，发现对抗扰动与微调均可抬高MOS却无一致主观收益。</div>
+</div>
+</div>
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-11/mt-sidon-speaker-activity-guided-joint-target-speech-extract-2612-16446/">MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration</a>
+<div class="card-meta">
+<span class="card-score">8.2</span>
+<span class="tag-pill">#目标说话人提取</span>
+<span class="card-date">2026-12-11</span>
+</div>
+<div class="card-tldr">用说话人日志估计的活动作为条件核，扩展 Sidon 修复模型，实现单通道未知说话人数下的联合目标提取与修复。</div>
+</div>
+</div>
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-11/residual-proposal-pursuit-for-pre-semantic-auditory-object-i-2612-16224/">Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures</a>
+<div class="card-meta">
+<span class="card-score">7.8</span>
+<span class="tag-pill">#乐器分离</span>
+<span class="card-date">2026-12-11</span>
+</div>
+<div class="card-tldr">提出 TriP 三阶段框架，在无语义标签下递归地从音乐混合中逐个'感知-提议-挑选'出听觉对象，实现预语义声源个体化。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -48,54 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-12-10</span>
 </div>
 <div class="card-tldr">提出双耳空间音频问答基准TC-SpARQ与事件条件空间编码器SMOSS-Audio，实现目标条件下的空间属性推理。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-10/intentsep-semantic-intent-guided-speech-separation-with-cont-2612-14316/">IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment</a>
-<div class="card-meta">
-<span class="card-score">7.8</span>
-<span class="tag-pill">#语音分离</span>
-<span class="card-date">2026-12-10</span>
-</div>
-<div class="card-tldr">用LLM从转写推断说话人交际意图，经FiLM注入SepFormer，并加音频-文本对比对齐，Libri2Mix上SI-SDRi较SepFormer提升0.60 dB。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-10/a-wavelet-domain-multichannel-noise-suppression-framework-fo-2612-14498/">A Wavelet-Domain Multichannel Noise Suppression Framework for Distributed Acoustic Sensing</a>
-<div class="card-meta">
-<span class="card-score">7.0</span>
-<span class="tag-pill">#语音增强</span>
-<span class="card-date">2026-12-10</span>
-</div>
-<div class="card-tldr">提出小波域多通道分布式声学传感降噪框架，并在两条海底光缆实测数据上验证噪声抑制与波形相干性提升。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-09/estimation-of-dense-pinna-landmarks-from-3d-head-meshes-2612-12910/">Estimation of Dense Pinna Landmarks from 3D Head Meshes</a>
-<div class="card-meta">
-<span class="card-score">8.8</span>
-<span class="tag-pill">#双耳音频</span>
-<span class="card-date">2026-12-09</span>
-</div>
-<div class="card-tldr">在3D头部网格上估计205点密集耳廓关键点，融合形状模型、DiffusionNet与多视角热图网络，达1.65mm误差。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-09/beyond-hard-transcripts-a-continuous-interface-to-pre-traine-2612-12745/">Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction</a>
-<div class="card-meta">
-<span class="card-score">8.8</span>
-<span class="tag-pill">#语音增强</span>
-<span class="card-date">2026-12-09</span>
-</div>
-<div class="card-tldr">用CTC对齐把构音障碍语音压成连续前缀，引导预训练TTS重建清晰语音，并用GRPO按ASR可懂度优化。</div>
 </div>
 </div>
 
