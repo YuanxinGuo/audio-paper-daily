@@ -18,21 +18,21 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">8.8</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-11/">MOSmaxxing: On the Pitfalls of Optimizing Predicted Speech Quality Scores</a>
-<div class="pick-tldr">系统检验优化预测MOS是否真能提升听感，发现对抗扰动与微调均可抬高MOS却无一致主观收益。</div>
-<div class="pick-meta"><span class="tag-pill">#语音增强</span><span>· 2026-12-11</span></div>
+<div class="pick-score">9.2</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-15/">Distance-Selective Auditory Augmentation on Wireless Hearables</a>
+<div class="pick-tldr">将左右助听器组成无线协同麦克风阵列，利用30ms通信延迟提取空间线索，实现按距离选择性增强目标说话人。</div>
+<div class="pick-meta"><span class="tag-pill">#目标说话人提取</span><span>· 2026-12-15</span></div>
 </div>
 </div>
 
 <div class="dashboard">
 <div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">6</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-11</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">5</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">9.2</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-15</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-11/" class="btn-primary">查看 2026-12-11 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-15/" class="btn-primary">查看 2026-12-15 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
@@ -41,61 +41,61 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-11/adapting-speech-foundation-models-for-target-speaker-asr-via-2612-17066/">Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention</a>
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/distance-selective-auditory-augmentation-on-wireless-hearabl-2612-22680/">Distance-Selective Auditory Augmentation on Wireless Hearables</a>
 <div class="card-meta">
-<span class="card-score">8.8</span>
+<span class="card-score">9.2</span>
 <span class="tag-pill">#目标说话人提取</span>
-<span class="card-date">2026-12-11</span>
+<span class="card-date">2026-12-15</span>
 </div>
-<div class="card-tldr">提出 FAME 框架，用前缀式注册-混合注意力（PEMA）将语音基础模型适配为目标说话人条件化表示，配合冻结 LLM 解码器完成 TS-ASR。</div>
+<div class="card-tldr">将左右助听器组成无线协同麦克风阵列，利用30ms通信延迟提取空间线索，实现按距离选择性增强目标说话人。</div>
 </div>
 </div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-11/mosmaxxing-on-the-pitfalls-of-optimizing-predicted-speech-qu-2612-16096/">MOSmaxxing: On the Pitfalls of Optimizing Predicted Speech Quality Scores</a>
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/open-ear-active-noise-cancellation-on-wireless-smart-glasses-2612-22696/">Open-Ear Active Noise Cancellation on Wireless Smart Glasses</a>
 <div class="card-meta">
 <span class="card-score">8.8</span>
 <span class="tag-pill">#语音增强</span>
-<span class="card-date">2026-12-11</span>
+<span class="card-date">2026-12-15</span>
 </div>
-<div class="card-tldr">系统检验优化预测MOS是否真能提升听感，发现对抗扰动与微调均可抬高MOS却无一致主观收益。</div>
+<div class="card-tldr">在无线开放式智能眼镜上实现全本地主动降噪，使眼镜播放语音的WER从48%降至16%。</div>
 </div>
 </div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-11/mt-sidon-speaker-activity-guided-joint-target-speech-extract-2612-16446/">MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration</a>
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/spaceslot-source-aware-perception-and-language-reasoning-for-2612-22501/">SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes</a>
 <div class="card-meta">
-<span class="card-score">8.2</span>
-<span class="tag-pill">#目标说话人提取</span>
-<span class="card-date">2026-12-11</span>
+<span class="card-score">8.6</span>
+<span class="tag-pill">#双耳音频</span>
+<span class="card-date">2026-12-15</span>
 </div>
-<div class="card-tldr">用说话人日志估计的活动作为条件核，扩展 Sidon 修复模型，实现单通道未知说话人数下的联合目标提取与修复。</div>
+<div class="card-tldr">提出 BinaSpace 双耳动态场景数据集与 SpaceSlot 模型，用竞争式时间槽对齐声源，联合潜变量与显式预测做空间语言推理。</div>
 </div>
 </div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-11/residual-proposal-pursuit-for-pre-semantic-auditory-object-i-2612-16224/">Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures</a>
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/cinematic-source-separation-with-dialogue-driven-sidechain-d-2612-22588/">Cinematic Source Separation with Dialogue-Driven Sidechain Ducking</a>
 <div class="card-meta">
 <span class="card-score">7.8</span>
-<span class="tag-pill">#乐器分离</span>
-<span class="card-date">2026-12-11</span>
+<span class="tag-pill">#语音分离</span>
+<span class="card-date">2026-12-15</span>
 </div>
-<div class="card-tldr">提出 TriP 三阶段框架，在无语义标签下递归地从音乐混合中逐个'感知-提议-挑选'出听觉对象，实现预语义声源个体化。</div>
+<div class="card-tldr">提出 CineAudioGen 智能体流水线生成含侧链闪避的四轨电影音频数据，并发布真实电影音频数据集 CineAudioDB，微调分离模型提升明显。</div>
 </div>
 </div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-10/target-conditioned-spatial-audio-reasoning-in-multi-event-sc-2612-14905/">Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes</a>
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/comparative-study-and-analysis-of-language-queried-audio-sou-2612-22063/">Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics</a>
 <div class="card-meta">
-<span class="card-score">8.2</span>
-<span class="tag-pill">#双耳音频</span>
-<span class="card-date">2026-12-10</span>
+<span class="card-score">7.8</span>
+<span class="tag-pill">#语音分离</span>
+<span class="card-date">2026-12-15</span>
 </div>
-<div class="card-tldr">提出双耳空间音频问答基准TC-SpARQ与事件条件空间编码器SMOSS-Audio，实现目标条件下的空间属性推理。</div>
+<div class="card-tldr">系统评测语言查询音频分离（LASS）的客观指标与主观听感相关性，并区分判别式与生成式范式。</div>
 </div>
 </div>
 
