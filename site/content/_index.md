@@ -18,26 +18,38 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">9.2</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-15/">Distance-Selective Auditory Augmentation on Wireless Hearables</a>
-<div class="pick-tldr">将左右助听器组成无线协同麦克风阵列，利用30ms通信延迟提取空间线索，实现按距离选择性增强目标说话人。</div>
-<div class="pick-meta"><span class="tag-pill">#目标说话人提取</span><span>· 2026-12-15</span></div>
+<div class="pick-score">8.8</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-17/">DeFormer: Latent-Based Music Source Separation Beyond Four Stems</a>
+<div class="pick-tldr">DeFormer 将音乐源分离从 4 轨扩展到 12 个乐器组，用跨源交互架构与稀疏监督训练配方，在留出集上取得 6.59 dB 平均 cSDR。</div>
+<div class="pick-meta"><span class="tag-pill">#乐器分离</span><span>· 2026-12-17</span></div>
 </div>
 </div>
 
 <div class="dashboard">
 <div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">5</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">9.2</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-15</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-17</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-15/" class="btn-primary">查看 2026-12-15 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-17/" class="btn-primary">查看 2026-12-17 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-17/deformer-latent-based-music-source-separation-beyond-four-st-2612-27220/">DeFormer: Latent-Based Music Source Separation Beyond Four Stems</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#乐器分离</span>
+<span class="card-date">2026-12-17</span>
+</div>
+<div class="card-tldr">DeFormer 将音乐源分离从 4 轨扩展到 12 个乐器组，用跨源交互架构与稀疏监督训练配方，在留出集上取得 6.59 dB 平均 cSDR。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -84,18 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-12-15</span>
 </div>
 <div class="card-tldr">提出 CineAudioGen 智能体流水线生成含侧链闪避的四轨电影音频数据，并发布真实电影音频数据集 CineAudioDB，微调分离模型提升明显。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/comparative-study-and-analysis-of-language-queried-audio-sou-2612-22063/">Comparative Study and Analysis of Language-Queried Audio Source Separation Methods and Metrics</a>
-<div class="card-meta">
-<span class="card-score">7.8</span>
-<span class="tag-pill">#语音分离</span>
-<span class="card-date">2026-12-15</span>
-</div>
-<div class="card-tldr">系统评测语言查询音频分离（LASS）的客观指标与主观听感相关性，并区分判别式与生成式范式。</div>
 </div>
 </div>
 
