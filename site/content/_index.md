@@ -18,26 +18,38 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">8.8</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-17/">DeFormer: Latent-Based Music Source Separation Beyond Four Stems</a>
-<div class="pick-tldr">DeFormer 将音乐源分离从 4 轨扩展到 12 个乐器组，用跨源交互架构与稀疏监督训练配方，在留出集上取得 6.59 dB 平均 cSDR。</div>
-<div class="pick-meta"><span class="tag-pill">#乐器分离</span><span>· 2026-12-17</span></div>
+<div class="pick-score">9.2</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-18/">Stem Fission: Source Separation Using Pre-learned Embeddings</a>
+<div class="pick-tldr">用自监督音乐基础模型 PupuM2D 的预学嵌入条件化分离器，在 MUSDB18-HQ 四轨上取得 14.97 dB 平均 cSDR 新 SOTA。</div>
+<div class="pick-meta"><span class="tag-pill">#乐器分离</span><span>· 2026-12-18</span></div>
 </div>
 </div>
 
 <div class="dashboard">
 <div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
 <div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-17</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card stat-top"><div class="stat-num">9.2</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-18</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-17/" class="btn-primary">查看 2026-12-17 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-18/" class="btn-primary">查看 2026-12-18 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-18/stem-fission-source-separation-using-pre-learned-embeddings-2612-27694/">Stem Fission: Source Separation Using Pre-learned Embeddings</a>
+<div class="card-meta">
+<span class="card-score">9.2</span>
+<span class="tag-pill">#乐器分离</span>
+<span class="card-date">2026-12-18</span>
+</div>
+<div class="card-tldr">用自监督音乐基础模型 PupuM2D 的预学嵌入条件化分离器，在 MUSDB18-HQ 四轨上取得 14.97 dB 平均 cSDR 新 SOTA。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -84,18 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-12-15</span>
 </div>
 <div class="card-tldr">提出 BinaSpace 双耳动态场景数据集与 SpaceSlot 模型，用竞争式时间槽对齐声源，联合潜变量与显式预测做空间语言推理。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/cinematic-source-separation-with-dialogue-driven-sidechain-d-2612-22588/">Cinematic Source Separation with Dialogue-Driven Sidechain Ducking</a>
-<div class="card-meta">
-<span class="card-score">7.8</span>
-<span class="tag-pill">#语音分离</span>
-<span class="card-date">2026-12-15</span>
-</div>
-<div class="card-tldr">提出 CineAudioGen 智能体流水线生成含侧链闪避的四轨电影音频数据，并发布真实电影音频数据集 CineAudioDB，微调分离模型提升明显。</div>
 </div>
 </div>
 
