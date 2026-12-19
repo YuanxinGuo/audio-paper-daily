@@ -18,21 +18,21 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">9.2</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-18/">Stem Fission: Source Separation Using Pre-learned Embeddings</a>
-<div class="pick-tldr">用自监督音乐基础模型 PupuM2D 的预学嵌入条件化分离器，在 MUSDB18-HQ 四轨上取得 14.97 dB 平均 cSDR 新 SOTA。</div>
-<div class="pick-meta"><span class="tag-pill">#乐器分离</span><span>· 2026-12-18</span></div>
+<div class="pick-score">6.8</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-19/">DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models</a>
+<div class="pick-tldr">分析全双工语音模型KV缓存内容特性，提出L0-Gate与JET调优的DuplexKV驱逐策略，在打断任务上优于现有策略。</div>
+<div class="pick-meta"><span class="tag-pill">#语音对话系统</span><span>· 2026-12-19</span></div>
 </div>
 </div>
 
 <div class="dashboard">
-<div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">9.2</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-18</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card"><div class="stat-num">1</div><div class="stat-label">今日抽取</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">0</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">6.8</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-19</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-18/" class="btn-primary">查看 2026-12-18 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-19/" class="btn-primary">查看 2026-12-19 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
