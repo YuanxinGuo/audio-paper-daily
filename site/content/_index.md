@@ -18,26 +18,38 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">6.8</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-19/">DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models</a>
-<div class="pick-tldr">分析全双工语音模型KV缓存内容特性，提出L0-Gate与JET调优的DuplexKV驱逐策略，在打断任务上优于现有策略。</div>
-<div class="pick-meta"><span class="tag-pill">#语音对话系统</span><span>· 2026-12-19</span></div>
+<div class="pick-score">8.2</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-22/">FocusMe: Bone-Conduction-Guided Speech Enhancement in Challenging Acoustic Scenarios</a>
+<div class="pick-tldr">利用同步骨传导语音同时做声学重建与免注册说话人条件，实现因果语音增强。</div>
+<div class="pick-meta"><span class="tag-pill">#语音增强</span><span>· 2026-12-22</span></div>
 </div>
 </div>
 
 <div class="dashboard">
-<div class="stat-card"><div class="stat-num">1</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">0</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">6.8</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-19</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">8.2</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-22</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-19/" class="btn-primary">查看 2026-12-19 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-22/" class="btn-primary">查看 2026-12-22 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-22/focusme-bone-conduction-guided-speech-enhancement-in-challen-2612-34137/">FocusMe: Bone-Conduction-Guided Speech Enhancement in Challenging Acoustic Scenarios</a>
+<div class="card-meta">
+<span class="card-score">8.2</span>
+<span class="tag-pill">#语音增强</span>
+<span class="card-date">2026-12-22</span>
+</div>
+<div class="card-tldr">利用同步骨传导语音同时做声学重建与免注册说话人条件，实现因果语音增强。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -84,18 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-12-15</span>
 </div>
 <div class="card-tldr">在无线开放式智能眼镜上实现全本地主动降噪，使眼镜播放语音的WER从48%降至16%。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/spaceslot-source-aware-perception-and-language-reasoning-for-2612-22501/">SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes</a>
-<div class="card-meta">
-<span class="card-score">8.6</span>
-<span class="tag-pill">#双耳音频</span>
-<span class="card-date">2026-12-15</span>
-</div>
-<div class="card-tldr">提出 BinaSpace 双耳动态场景数据集与 SpaceSlot 模型，用竞争式时间槽对齐声源，联合潜变量与显式预测做空间语言推理。</div>
 </div>
 </div>
 
