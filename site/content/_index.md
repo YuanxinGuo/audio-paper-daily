@@ -18,26 +18,50 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">8.2</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-22/">FocusMe: Bone-Conduction-Guided Speech Enhancement in Challenging Acoustic Scenarios</a>
-<div class="pick-tldr">利用同步骨传导语音同时做声学重建与免注册说话人条件，实现因果语音增强。</div>
-<div class="pick-meta"><span class="tag-pill">#语音增强</span><span>· 2026-12-22</span></div>
+<div class="pick-score">8.8</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-23/">AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration</a>
+<div class="pick-tldr">提出 AnyEnhance2，用 Headroom-Anchored RL 与 Condition-Swap Guidance 控制生成自由度，实现语音、歌声、音乐的通用音频修复。</div>
+<div class="pick-meta"><span class="tag-pill">#语音增强</span><span>· 2026-12-23</span></div>
 </div>
 </div>
 
 <div class="dashboard">
 <div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">8.2</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-22</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">2</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-23</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-22/" class="btn-primary">查看 2026-12-22 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-23/" class="btn-primary">查看 2026-12-23 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-23/anyenhance2-controlling-generative-freedom-for-faithful-and--2612-37562/">AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#语音增强</span>
+<span class="card-date">2026-12-23</span>
+</div>
+<div class="card-tldr">提出 AnyEnhance2，用 Headroom-Anchored RL 与 Condition-Swap Guidance 控制生成自由度，实现语音、歌声、音乐的通用音频修复。</div>
+</div>
+</div>
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-23/leveraging-anonymized-domain-specific-data-to-improve-denois-2612-37452/">Leveraging Anonymized Domain Specific Data To Improve Denoising in Spontaneous Speech</a>
+<div class="card-meta">
+<span class="card-score">7.0</span>
+<span class="tag-pill">#语音增强</span>
+<span class="card-date">2026-12-23</span>
+</div>
+<div class="card-tldr">利用匿名用户采集的领域特定数据微调现有语音降噪模型，缓解自发语音中笑声、喊叫被误删的问题。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -72,30 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-12-17</span>
 </div>
 <div class="card-tldr">DeFormer 将音乐源分离从 4 轨扩展到 12 个乐器组，用跨源交互架构与稀疏监督训练配方，在留出集上取得 6.59 dB 平均 cSDR。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/distance-selective-auditory-augmentation-on-wireless-hearabl-2612-22680/">Distance-Selective Auditory Augmentation on Wireless Hearables</a>
-<div class="card-meta">
-<span class="card-score">9.2</span>
-<span class="tag-pill">#目标说话人提取</span>
-<span class="card-date">2026-12-15</span>
-</div>
-<div class="card-tldr">将左右助听器组成无线协同麦克风阵列，利用30ms通信延迟提取空间线索，实现按距离选择性增强目标说话人。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-15/open-ear-active-noise-cancellation-on-wireless-smart-glasses-2612-22696/">Open-Ear Active Noise Cancellation on Wireless Smart Glasses</a>
-<div class="card-meta">
-<span class="card-score">8.8</span>
-<span class="tag-pill">#语音增强</span>
-<span class="card-date">2026-12-15</span>
-</div>
-<div class="card-tldr">在无线开放式智能眼镜上实现全本地主动降噪，使眼镜播放语音的WER从48%降至16%。</div>
 </div>
 </div>
 
