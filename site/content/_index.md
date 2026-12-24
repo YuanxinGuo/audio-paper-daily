@@ -18,21 +18,21 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">8.8</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-23/">AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration</a>
-<div class="pick-tldr">提出 AnyEnhance2，用 Headroom-Anchored RL 与 Condition-Swap Guidance 控制生成自由度，实现语音、歌声、音乐的通用音频修复。</div>
-<div class="pick-meta"><span class="tag-pill">#语音增强</span><span>· 2026-12-23</span></div>
+<div class="pick-score">7.8</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-24/">ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation</a>
+<div class="pick-tldr">提出双向合成偏好增强训练表现力评判模型 ExpCritic，并作为 GRPO 奖励模型提升 TTS 表现力。</div>
+<div class="pick-meta"><span class="tag-pill">#语音合成</span><span>· 2026-12-24</span></div>
 </div>
 </div>
 
 <div class="dashboard">
 <div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">2</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-23</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">0</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">7.8</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-24</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-23/" class="btn-primary">查看 2026-12-23 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-24/" class="btn-primary">查看 2026-12-24 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
