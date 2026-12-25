@@ -18,21 +18,21 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">7.8</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-24/">ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation</a>
-<div class="pick-tldr">提出双向合成偏好增强训练表现力评判模型 ExpCritic，并作为 GRPO 奖励模型提升 TTS 表现力。</div>
-<div class="pick-meta"><span class="tag-pill">#语音合成</span><span>· 2026-12-24</span></div>
+<div class="pick-score">8.2</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-25/">SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It</a>
+<div class="pick-tldr">用纯文本SpectroText表示语音，使冻结文本LLM无需听音频即可理解、编辑与生成语音。</div>
+<div class="pick-meta"><span class="tag-pill">#音频生成</span><span>· 2026-12-25</span></div>
 </div>
 </div>
 
 <div class="dashboard">
 <div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">0</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">7.8</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-24</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">8.2</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-25</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-24/" class="btn-primary">查看 2026-12-24 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-25/" class="btn-primary">查看 2026-12-25 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
