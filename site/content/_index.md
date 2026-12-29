@@ -18,26 +18,50 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 </div>
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
-<div class="pick-score">8.2</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-25/">SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It</a>
-<div class="pick-tldr">用纯文本SpectroText表示语音，使冻结文本LLM无需听音频即可理解、编辑与生成语音。</div>
-<div class="pick-meta"><span class="tag-pill">#音频生成</span><span>· 2026-12-25</span></div>
+<div class="pick-score">8.8</div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-29/">ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds</a>
+<div class="pick-tldr">ASPEN 用非对称分析/合成窗解耦频率分辨率与延迟，实现 0~7.875ms 可验证延迟的语音增强。</div>
+<div class="pick-meta"><span class="tag-pill">#语音增强</span><span>· 2026-12-29</span></div>
 </div>
 </div>
 
 <div class="dashboard">
-<div class="stat-card"><div class="stat-num">10</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
-<div class="stat-card stat-top"><div class="stat-num">8.2</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-25</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card"><div class="stat-num">5</div><div class="stat-label">今日抽取</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">2</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-29</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-25/" class="btn-primary">查看 2026-12-25 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-29/" class="btn-primary">查看 2026-12-29 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-29/variational-bayesian-inference-with-multi-aspect-neural-guid-2612-44178/">Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#语音增强</span>
+<span class="card-date">2026-12-29</span>
+</div>
+<div class="card-tldr">提出VING，用多任务网络同时提供神经语音先验与VBI初始化，并自适应调整CTF长度，提升去混响质量与ASR性能。</div>
+</div>
+</div>
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-29/aspen-verified-latency-speech-enhancement-from-zero-to-eight-2612-44109/">ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#语音增强</span>
+<span class="card-date">2026-12-29</span>
+</div>
+<div class="card-tldr">ASPEN 用非对称分析/合成窗解耦频率分辨率与延迟，实现 0~7.875ms 可验证延迟的语音增强。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -72,30 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-12-22</span>
 </div>
 <div class="card-tldr">利用同步骨传导语音同时做声学重建与免注册说话人条件，实现因果语音增强。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-18/stem-fission-source-separation-using-pre-learned-embeddings-2612-27694/">Stem Fission: Source Separation Using Pre-learned Embeddings</a>
-<div class="card-meta">
-<span class="card-score">9.2</span>
-<span class="tag-pill">#乐器分离</span>
-<span class="card-date">2026-12-18</span>
-</div>
-<div class="card-tldr">用自监督音乐基础模型 PupuM2D 的预学嵌入条件化分离器，在 MUSDB18-HQ 四轨上取得 14.97 dB 平均 cSDR 新 SOTA。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-17/deformer-latent-based-music-source-separation-beyond-four-st-2612-27220/">DeFormer: Latent-Based Music Source Separation Beyond Four Stems</a>
-<div class="card-meta">
-<span class="card-score">8.8</span>
-<span class="tag-pill">#乐器分离</span>
-<span class="card-date">2026-12-17</span>
-</div>
-<div class="card-tldr">DeFormer 将音乐源分离从 4 轨扩展到 12 个乐器组，用跨源交互架构与稀疏监督训练配方，在留出集上取得 6.59 dB 平均 cSDR。</div>
 </div>
 </div>
 
