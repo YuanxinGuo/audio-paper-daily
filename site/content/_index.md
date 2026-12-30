@@ -19,25 +19,37 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <div class="hero-pick">
 <div class="pick-label">今日一言推荐</div>
 <div class="pick-score">8.8</div>
-<a class="pick-title" href="/audio-paper-daily/posts/2026-12-29/">ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds</a>
-<div class="pick-tldr">ASPEN 用非对称分析/合成窗解耦频率分辨率与延迟，实现 0~7.875ms 可验证延迟的语音增强。</div>
-<div class="pick-meta"><span class="tag-pill">#语音增强</span><span>· 2026-12-29</span></div>
+<a class="pick-title" href="/audio-paper-daily/posts/2026-12-30/">Flow-Based Target Speaker Extraction with Positive and Negative Enrollments</a>
+<div class="pick-tldr">首个面向正负注册（PN Enrollments）的流匹配目标说话人提取框架，用估计混合比实现单步推理，SI-SNRi 提升 2.3~2.4 dB。</div>
+<div class="pick-meta"><span class="tag-pill">#目标说话人提取</span><span>· 2026-12-30</span></div>
 </div>
 </div>
 
 <div class="dashboard">
-<div class="stat-card"><div class="stat-num">5</div><div class="stat-label">今日抽取</div></div>
-<div class="stat-card stat-focus"><div class="stat-num">2</div><div class="stat-label">重点领域</div></div>
+<div class="stat-card"><div class="stat-num">9</div><div class="stat-label">今日抽取</div></div>
+<div class="stat-card stat-focus"><div class="stat-num">1</div><div class="stat-label">重点领域</div></div>
 <div class="stat-card stat-top"><div class="stat-num">8.8</div><div class="stat-label">最高分</div></div>
-<div class="stat-card"><div class="stat-num">2026-12-29</div><div class="stat-label">最近更新</div></div>
+<div class="stat-card"><div class="stat-num">2026-12-30</div><div class="stat-label">最近更新</div></div>
 </div>
 
-<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-29/" class="btn-primary">查看 2026-12-29 完整速递 →</a></p>
+<p class="dashboard-cta"><a href="/audio-paper-daily/posts/2026-12-30/" class="btn-primary">查看 2026-12-30 完整速递 →</a></p>
 
 ## 🎯 重点领域最新
 
 > 跨日聚合：你亲选的 5 个领域里最近被分析的论文
 
+<div class="paper-card paper-card-focus">
+<div class="card-rank">⭐</div>
+<div class="card-body">
+<a class="card-title" href="/audio-paper-daily/posts/2026-12-30/flow-based-target-speaker-extraction-with-positive-and-negat-2612-45974/">Flow-Based Target Speaker Extraction with Positive and Negative Enrollments</a>
+<div class="card-meta">
+<span class="card-score">8.8</span>
+<span class="tag-pill">#目标说话人提取</span>
+<span class="card-date">2026-12-30</span>
+</div>
+<div class="card-tldr">首个面向正负注册（PN Enrollments）的流匹配目标说话人提取框架，用估计混合比实现单步推理，SI-SNRi 提升 2.3~2.4 dB。</div>
+</div>
+</div>
 <div class="paper-card paper-card-focus">
 <div class="card-rank">⭐</div>
 <div class="card-body">
@@ -84,18 +96,6 @@ description: "每日自动追踪语音与音频 AI 前沿论文，DeepSeek 深�
 <span class="card-date">2026-12-23</span>
 </div>
 <div class="card-tldr">利用匿名用户采集的领域特定数据微调现有语音降噪模型，缓解自发语音中笑声、喊叫被误删的问题。</div>
-</div>
-</div>
-<div class="paper-card paper-card-focus">
-<div class="card-rank">⭐</div>
-<div class="card-body">
-<a class="card-title" href="/audio-paper-daily/posts/2026-12-22/focusme-bone-conduction-guided-speech-enhancement-in-challen-2612-34137/">FocusMe: Bone-Conduction-Guided Speech Enhancement in Challenging Acoustic Scenarios</a>
-<div class="card-meta">
-<span class="card-score">8.2</span>
-<span class="tag-pill">#语音增强</span>
-<span class="card-date">2026-12-22</span>
-</div>
-<div class="card-tldr">利用同步骨传导语音同时做声学重建与免注册说话人条件，实现因果语音增强。</div>
 </div>
 </div>
 
